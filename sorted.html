@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chef Chan - Menu</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hoursbar"><span>Mon - Sat: 11:00 AM - 10:00 PM</span><span>Sunday: 12:00 PM - 10:00 PM</span><span>THANKSGIVING: <b>CLOSED</b></span></div>
+<header class="mast wrap">
+  <h1><a class="logo" href="index.html"><img src="Chef%20Chan%20Logo.png" width="1230" height="412" alt="廚 Chef Chan Restaurant"></a></h1>
+  <h2 class="pagename">Sorted Layout</h2><div class="calls"><a href="tel:+12019332288">(201) 933-2288</a><a href="tel:+12019330668">(201) 933-0668</a></div>
+</header>
+<nav class="tools" aria-label="Menu sections"><div class="cash">Do you know that we ONLY take cash and DO NOT deliver?</div><div class="wrap">
+<input id="find" type="search" placeholder="Search a dish or item number" aria-label="Search a dish or item number">
+<div class="cats"><a href="#popularsection">Popular</a><a href="#chickensection">Chicken</a><a href="#porksection">Pork</a><a href="#shrimpsection">Shrimp</a><a href="#beefsection">Beef</a><a href="#vegsection">Vegetables</a></div></div></nav>
+<!--
+  HOW TO CHANGE THE MENU
+  Each dish is one line:   number | name | price | price
+  The line above each list names the columns. Extra spaces are fine.
+  To change a price, type over the number and save. Nothing else to update.
+  A * before the number makes the dish red (spicy).
+  N/A means that size is not sold. A line with no number starts with |
+-->
+<main id="main" class="wrap"><div class="intro"><p>Sorted Layout does not include everything on the <a href="traditional.html">Traditional Layout</a>. (I don't get paid enough for this)</p><br><p class="spicy-key">* Means Spicy</p></div>
+<p class="none" hidden>Hmmm... we couldn't find that. Please try another name or number.<br>If that doesn't work, refer to the <a href="traditional.html">Traditional Layout</a>.</p>
+
+
+<section class="sheet" id="popularsection"><header><h2>Most Popular</h2></header>
+<div class="row head" aria-hidden="true"><span></span><span class="name">Item</span><span class="wide">Price</span></div>
+<!--
+No.  | Dish                                            | Small or only  | Large
+-->
+<script type="text/menu">
+*147 | General Tso's Chicken                           | 14.75
+10   | Boneless Spare Ribs                             | 11.25 (Sm.)    | 18.50 (Lg.)
+90   | Chicken w. Broccoli                             | 9.10 (Sm.)     | 13.95 (Lg.)
+12   | Wonton Soup                                     | 3.50 (Sm.)     | 5.75 (Lg.)
+50   | Chicken Lo Mein                                 | 11.30
+8    | Fried or Steamed Dumplings (7)                  | 8.25
+21   | Roast Pork Fried Rice                           | 7.05 (Sm.)     | 11.25 (Lg.)
+80   | Beef w. Broccoli                                | 9.55 (Sm.)     | 14.25 (Lg.)
+61   | Sweet and Sour Chicken                          | 12.35
+*153 | Sesame Chicken                                  | 15.75
+     | Chicken Wings (4)                               | 8.50 (Plain)   | 10.75 (w. Pork Fried Rice)
+     | Crab Rangoons (6)                               | 7.75
+</script>
+</section>
+
+
+<section class="sheet" id="chickensection"><header><h2>Chicken Dishes</h2></header>
+<div class="row head" aria-hidden="true"><span></span><span class="name">Item</span><span class="wide">Price</span></div>
+<!--
+No.  | Dish                                            | Small or only  | Large
+-->
+<script type="text/menu">
+14   | Chicken Rice Soup                               | 3.35 (Sm.)     | 5.65 (Lg.)
+15   | Chicken Noodle Soup                             | 3.50 (Sm.)     | 5.75 (Lg.)
+17   | Chicken Yat Gaw Mein                            | 7.75
+22   | Chicken Fried Rice                              | 7.15 (Sm.)     | 11.35 (Lg.)
+27   | Chicken Chow Mein                               | 7.35 (Sm.)     | 11.50 (Lg.)
+32   | Subgum Chicken Chow Mein                        | 7.80 (Sm.)     | 12.15 (Lg.)
+34   | White Meat Chicken Chow Mein                    | 7.55 (Sm.)     | 11.85 (Lg.)
+38   | Chicken Chop Suey                               | 7.40 (Sm.)     | 11.60 (Lg.)
+44   | Chicken Chow Mei Fun                            | 11.25
+50   | Chicken Lo Mein                                 | 11.30
+55   | Chicken Egg Foo Young                           | 11.10
+61   | Sweet and Sour Chicken                          | 12.35
+81   | Moo Goo Gai Pan                                 | 9.10 (Sm.)     | 13.95 (Lg.)
+82   | Chicken Almond Ding                             | 9.15 (Sm.)     | 14.05 (Lg.)
+83   | Curry Chicken w. Onions                         | 9.10 (Sm.)     | 13.95 (Lg.)
+84   | Chicken w. Pepper and Tomato                    | 9.25 (Sm.)     | 14.15 (Lg.)
+85   | Chicken w. Oyster Sauce                         | 9.10 (Sm.)     | 13.95 (Lg.)
+86   | Chicken w. Bean Sprouts                         | 9.10 (Sm.)     | 13.95 (Lg.)
+*87  | Chicken w. Black Bean Sauce                     | 9.25 (Sm.)     | 14.15 (Lg.)
+88   | Chicken w. Snow Peas                            | 9.15 (Sm.)     | 14.05 (Lg.)
+89   | Chicken w. Mix Vegetables                       | 9.15 (Sm.)     | 14.05 (Lg.)
+90   | Chicken w. Broccoli                             | 9.10 (Sm.)     | 13.95 (Lg.)
+*109 | Chicken w. Garlic Sauce                         | 14.10
+*115 | Chicken w. Scallion                             | 14.10
+*119 | Hot Hunan Chicken                               | 14.10
+*125 | Spicy Shredded Chicken                          | 14.10
+129  | Mu Shee Chicken (w. 4 pancakes)                 | 13.25
+*134 | Chicken Szechuan Style                          | 14.10
+137  | Chicken w. Baby Corn                            | 14.10
+*138 | Chef Chan's Chicken                             | 17.25
+*140 | Kung Pao Chicken w. Peanuts                     | 14.10
+143  | Boneless Chicken                                | 13.85
+*144 | Dae Chien Chicken                               | 14.75
+145  | Lemon Chicken                                   | 14.15
+*147 | General Tso's Chicken                           | 14.75
+148  | Diced Chicken w. Cashew Nuts                    | 14.25
+*151 | Orange Chicken                                  | 15.55
+*153 | Sesame Chicken                                  | 15.75
+155  | Straw Mushroom w. Chicken                       | 16.25
+164  | Chicken w. Broccoli & Snow Peas                | 15.85
+D2   | Chicken w. Broccoli (Steamed)                   | 9.10           | 13.95
+D4   | Chicken w. Mixed Vegetables (Steamed)           | 9.15           | 14.05
+     | Chicken Wings (4)                               | 8.50 (Plain)   | 10.75 (w. Pork Fried Rice)
+     | 1/2 Chicken                                     | 9.00 (Plain)   | 11.25 (w. Pork Fried Rice)
+</script>
+</section>
+
+
+<section class="sheet" id="porksection"><header><h2>Pork Dishes</h2></header>
+<div class="row head" aria-hidden="true"><span></span><span class="name">Item</span><span class="wide">Price</span></div>
+<!--
+No.  | Dish                                            | Small or only  | Large
+-->
+<script type="text/menu">
+1    | Roast Pork Egg Roll                             | 2.15
+5    | Fried Wonton (12)                               | 6.50
+6    | Roast Pork Slices                               | 11.25
+7    | Barbecued Spare Ribs (on bone)                  | 11.25 (Sm.)    | 18.50 (Lg.)
+8    | Fried or Steamed Dumplings (7)                  | 8.25
+10   | Boneless Spare Ribs                             | 11.25 (Sm.)    | 18.50 (Lg.)
+12   | Wonton Soup                                     | 3.50 (Sm.)     | 5.75 (Lg.)
+13   | Wonton w. Egg Drop Soup                         | 3.80 (Sm.)     | 6.50 (Lg.)
+17   | Roast Pork Yat Gaw Mein                         | 7.75
+21   | Roast Pork Fried Rice                           | 7.05 (Sm.)     | 11.25 (Lg.)
+28   | Roast Pork Chow Mein                            | 7.10 (Sm.)     | 11.35 (Lg.)
+37   | Roast Pork Chop Suey                            | 7.35 (Sm.)     | 11.50 (Lg.)
+43   | Roast Pork Chow Mei Fun                         | 11.25
+49   | Roast Pork Lo Mein                              | 10.70
+54   | Roast Pork Egg Foo Young                        | 10.75
+60   | Sweet and Sour Pork                             | 12.05
+63   | Roast Pork w. Bean Sprouts                      | 8.75 (Sm.)     | 12.50 (Lg.)
+64   | Roast Pork w. Chinese Vegetables                | 9.00 (Sm.)     | 13.25 (Lg.)
+65   | Roast Pork w. Mixed Chinese Vegetables          | 9.05 (Sm.)     | 13.30 (Lg.)
+66   | Roast Pork w. Mushrooms                         | 9.05 (Sm.)     | 13.30 (Lg.)
+67   | Roast Pork w. Oyster Sauce                      | 9.00 (Sm.)     | 13.25 (Lg.)
+*68  | Spare Ribs w. Black Bean Sauce                  | 19.80
+69   | Roast Pork w. Snow Peas                         | 9.05 (Sm.)     | 13.30 (Lg.)
+70   | Roast Pork w. Broccoli                          | 9.00 (Sm.)     | 13.25 (Lg.)
+*108 | Roast Pork w. Garlic Sauce                      | 13.65
+*113 | Roast Pork w. Scallion                          | 13.65
+*118 | Hot Hunan Pork                                  | 13.65
+*124 | Spicy Shredded Pork                             | 13.65
+128  | Mu Shee Pork (w. 4 pancakes)                   | 12.75
+*133 | Pork Szechuan Style                             | 13.65
+*141 | Kung Pao Pork w. Peanuts                         | 13.65
+*146 | Double Cooked Pork                              | 13.75
+157  | Straw Mushroom w. Pork                          | 16.20
+</script>
+</section>
+
+
+<section class="sheet" id="shrimpsection"><header><h2>Shrimp Dishes</h2></header>
+<div class="row head" aria-hidden="true"><span></span><span class="name">Item</span><span class="wide">Price</span></div>
+<!--
+No.  | Dish                                            | Small or only  | Large
+-->
+<script type="text/menu">
+2    | Shrimp Egg Roll                                 | 2.30
+3    | Shrimp Toast                                    | 6.25
+4    | Fantail Shrimp (5)                              | 8.50
+23   | Shrimp Fried Rice                               | 7.85 (Sm.)     | 12.35 (Lg.)
+29   | Shrimp Chow Mein                                | 7.80 (Sm.)     | 12.15 (Lg.)
+33   | Subgum Shrimp Chow Mein                         | 8.10 (Sm.)     | 12.60 (Lg.)
+40   | Shrimp Chop Suey                                | 7.90 (Sm.)     | 12.20 (Lg)
+46   | Shrimp Chow Mei Fun                             | 12.25
+47   | Special Chow Mei Fun                            | 12.75
+51   | Shrimp Lo Mein                                  | 12.10
+53   | House Special Lo Mein                           | 12.40
+56   | Shrimp Egg Foo Young                            | 11.75
+62   | Sweet and Sour Shrimp                           | 14.55
+93   | Shrimp w. Bean Sprouts                          | 9.40 (Sm.)     | 14.05 (Lg)
+94   | Shrimp w. Almond Ding                           | 9.85 (Sm.)     | 14.55 (Lg)
+95   | Curry Shrimp w. Onions                          | 9.60 (Sm.)     | 14.45 (Lg)
+96   | Shrimp w. Mushrooms                             | 9.85 (Sm.)     | 14.55 (Lg)
+97   | Butterfly Shrimp w. Bacon                       | 17.75
+*98  | Shrimp w. Black Bean Sauce                      | 9.95 (Sm.)     | 14.65 (Lg)
+99   | Shrimp w. Mixed Vegetables                      | 9.85 (Sm.)     | 14.55 (Lg)
+100  | Shrimp w. Chinese Vegetables                    | 9.60 (Sm.)     | 14.45 (Lg)
+101  | Shrimp w. Green Pepper, Tomato                  | 9.95 (Sm.)     | 14.65 (Lg)
+102  | Shrimp w. Snow Peas                             | 9.85 (Sm.)     | 14.55 (Lg)
+103  | Shrimp w. Broccoli                              | 9.60 (Sm.)     | 14.45 (Lg)
+*111 | Shrimp w. Garlic Sauce                          | 14.75
+*116 | Shrimp w. Scallion                              | 14.75
+*117 | Shrimp & Scallop w. Garlic Sauce                | 17.75
+*121 | Hot Hunan Shrimp                                | 14.75
+*126 | Spicy Shredded Shrimp                           | 14.75
+130  | Mu Shee Shrimp (w. 4 pancakes)                  | 14.20
+*135 | Shrimp Szechuan Style                           | 14.75
+*142 | Kung Pao Shrimp w. Peanuts                      | 14.75
+150  | Diced Shrimp w. Cashew Nuts                     | 14.85
+158  | Straw Mushroom w. Shrimp                        | 16.95
+160  | Tung Ting Shrimp                                | 16.25
+D3   | Shrimp w. Broccoli (Steamed)                    | 9.60 (Sm.)     | 14.45 (Lg.)
+D5   | Shrimp w. Mixed Vegetables (Steamed)            | 9.85 (Sm.)     | 14.55 (Lg.)
+     | Fried Baby Shrimp (15)                          | 9.50 (Plain)   | 11.75 (w. Pork Fried Rice)
+</script>
+</section>
+
+
+<section class="sheet" id="beefsection"><header><h2>Beef Dishes</h2></header>
+<div class="row head" aria-hidden="true"><span></span><span class="name">Item</span><span class="wide">Price</span></div>
+<!--
+No.  | Dish                                            | Small or only  | Large
+-->
+<script type="text/menu">
+24   | Beef Fried Rice                                 | 7.75 (Sm.)     | 12.25 (Lg.)
+25   | Subgum Fried Rice                               | 8.05 (Sm.)     | 12.50 (Lg.)
+31   | Beef Chow Mein                                  | 7.75 (Sm.)     | 12.05 (Lg.)
+39   | Beef Chop Suey                                  | 7.80 (Sm.)     | 12.15 (Lg.)
+45   | Beef Chow Mei Fun                               | 12.10
+47   | Special Chow Mei Fun                            | 12.75
+52   | Beef Lo Mein                                    | 12.05
+53   | House Special Lo Mein                           | 12.40
+59   | Beef Egg Foo Young                              | 11.70
+71   | Pepper Steak w. Onions                          | 9.55 (Sm.)     | 14.25 (Lg.)
+72   | Pepper Steak w. Tomatoes                        | 9.75 (Sm.)     | 14.35 (Lg.)
+73   | Beef w. Bean Sprouts                            | 9.55 (Sm.)     | 14.25 (Lg.)
+74   | Beef w. Chinese Vegetables                      | 9.65 (Sm.)     | 14.30 (Lg.)
+75   | Beef w. Mixed Chinese Vegetables                | 9.75 (Sm.)     | 14.35 (Lg.)
+76   | Beef w. Mushrooms                               | 9.65 (Sm.)     | 14.30 (Lg.)
+77   | Beef w. Oyster Sauce                            | 9.55 (Sm.)     | 14.25 (Lg.)
+78   | Beef w. Snow Peas                               | 9.65 (Sm.)     | 14.30 (Lg.)
+*79  | Beef w. Black Bean Sauce                        | 9.75 (Sm.)     | 14.35 (Lg.)
+80   | Beef w. Broccoli                                | 9.55 (Sm.)     | 14.25 (Lg.)
+</script>
+</section>
+
+
+<section class="sheet" id="vegsection"><header><h2>Vegetable Dishes</h2></header>
+<div class="row head" aria-hidden="true"><span></span><span class="name">Item</span><span class="wide">Price</span></div>
+<!--
+No.  | Dish                                            | Small or only  | Large
+-->
+<script type="text/menu">
+19   | Vegetable w. Bean Cakes                         | 7.25
+20   | Vegetable Soup                                  | 6.85
+26   | Vegetable Fried Rice                            | 6.75 (Sm.)     | 10.50 (Lg.)
+30   | Vegetable Chow Mein                             | 6.95 (Sm.)     | 11.05 (Lg.)
+41   | Vegetable Chop Suey                             | 7.00 (Sm.)     | 11.10 (Lg.)
+42   | Vegetable Chow Mei Fun                          | 10.45
+48   | Vegetable Lo Mein                               | 10.35
+57   | Mushroom Egg Foo Young                          | 11.55
+58   | Vegetable Egg Foo Young                         | 10.50
+*104 | Ma Po Bean Curd                                 | 12.25
+*105 | Bean Curd Szechuan Style                        | 12.35
+106  | Vegetable Delight                               | 11.75
+*107 | Broccoli w. Garlic Sauce                        | 11.85
+D1   | Mixed Vegetables (Steamed)                      | 7.50 (Sm.)     | 11.75 (Lg.)
+     | Spring Roll (each)                              | 1.00
+</script>
+</section>
+</main>
+<footer><div class="wrap"><p>238 Paterson Avenue, East Rutherford NJ, 07073</p><p>(201) 933-2288 | (201) 933-0668</p>
+<p><a href="index.html">Home</a> &nbsp; <a href="traditional.html">Traditional</a> &nbsp; <a href="sorted.html">Sorted</a></p></div></footer>
+<a class="switch" href="traditional.html">Switch to Traditional Menu <span aria-hidden="true">&rarr;</span></a>
+<div class="slip-bar"><button type="button" aria-haspopup="dialog"><span id="count">To add to planner, select a price</span><span id="sum"></span></button></div>
+<dialog id="slip" aria-labelledby="slip-h"><div class="slip"><h2 id="slip-h">Your items</h2>
+<p>This planner is here to help you plan and estimate the cost of your order. It can also help make sure you don't get hit by your spouse for forgetting their food. However, it <b>DOES NOT</b> automatically place your order. To place your order, call us.</p><ul></ul>
+<div class="total"><span>*Subtotal</span><span id="total">0.00</span></div>
+<p>*Before tax and rounding. Excludes add-ons and modifications.</p>
+<div class="calls"><a href="tel:+12019332288" style="grid-column:1/-1">(201) 933-2288</a></div>
+<div class="actions"><button type="button" id="clear">Clear planner</button><button type="button" class="primary" id="close">Back to menu</button></div></div></dialog>
+<script src="menu.js"></script>
+<script src="alert.js"></script>
+</body>
+</html>
